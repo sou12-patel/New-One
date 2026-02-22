@@ -17,5 +17,6 @@ public static void main(String [] args){
    demo d1 = new demo(d);
    System.out.println(d.i+" "+d.j);
    System.out.println(d1.i+" "+d1.j);
+   System.out.println(10+30);
 }
 }
